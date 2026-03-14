@@ -1,0 +1,1001 @@
+Food_Item,Ripeness_State,Storage_Condition,Shelf_Life_Days,Source
+Banana,Fresh/Raw,Room Temperature,5.0,StillTasty
+Banana,Ripe but still good,Room Temperature,2.0,StillTasty
+Banana,Slightly Overripe,Room Temperature,1.0,StillTasty
+Banana,Fresh/Raw,Refrigerator,7.0,StillTasty
+Banana,Ripe but still good,Refrigerator,5.0,StillTasty
+Banana,Slightly Overripe,Refrigerator,2.0,StillTasty
+Banana,Fresh/Raw,Freezer,90.0,StillTasty
+Banana,Ripe but still good,Freezer,90.0,StillTasty
+Banana,Slightly Overripe,Freezer,90.0,StillTasty
+Apple,Fresh/Raw,Room Temperature,21.0,StillTasty
+Apple,Ripe but still good,Room Temperature,14.0,StillTasty
+Apple,Slightly Overripe,Room Temperature,7.0,StillTasty
+Apple,Fresh/Raw,Refrigerator,60.0,StillTasty
+Apple,Ripe but still good,Refrigerator,45.0,StillTasty
+Apple,Slightly Overripe,Refrigerator,30.0,StillTasty
+Apple,Fresh/Raw,Freezer,365.0,StillTasty
+Orange,Fresh/Raw,Room Temperature,7.0,StillTasty
+Orange,Ripe but still good,Room Temperature,5.0,StillTasty
+Orange,Slightly Overripe,Room Temperature,3.0,StillTasty
+Orange,Fresh/Raw,Refrigerator,21.0,CitrusAmerica
+Orange,Ripe but still good,Refrigerator,14.0,CitrusAmerica
+Orange,Slightly Overripe,Refrigerator,7.0,CitrusAmerica
+Orange,Fresh/Raw,Freezer,180.0,StillTasty
+Lemon,Fresh/Raw,Room Temperature,14.0,CitrusAmerica
+Lemon,Ripe but still good,Room Temperature,10.0,CitrusAmerica
+Lemon,Fresh/Raw,Refrigerator,28.0,CitrusAmerica
+Lemon,Ripe but still good,Refrigerator,21.0,CitrusAmerica
+Lemon,Fresh/Raw,Freezer,365.0,StillTasty
+Lime,Fresh/Raw,Room Temperature,7.0,CitrusAmerica
+Lime,Ripe but still good,Room Temperature,5.0,CitrusAmerica
+Lime,Fresh/Raw,Refrigerator,14.0,CitrusAmerica
+Lime,Ripe but still good,Refrigerator,10.0,CitrusAmerica
+Lime,Fresh/Raw,Freezer,365.0,StillTasty
+Grapefruit,Fresh/Raw,Room Temperature,5.0,CitrusAmerica
+Grapefruit,Ripe but still good,Room Temperature,3.0,CitrusAmerica
+Grapefruit,Fresh/Raw,Refrigerator,28.0,CitrusAmerica
+Grapefruit,Ripe but still good,Refrigerator,21.0,CitrusAmerica
+Grapefruit,Fresh/Raw,Freezer,365.0,StillTasty
+Strawberry,Fresh/Raw,Room Temperature,1.0,StillTasty
+Strawberry,Fresh/Raw,Refrigerator,7.0,Driscoll's
+Strawberry,Fresh/Raw,Freezer,365.0,StillTasty
+Blueberry,Fresh/Raw,Room Temperature,1.0,Driscoll's
+Blueberry,Fresh/Raw,Refrigerator,7.0,Driscoll's
+Blueberry,Fresh/Raw,Freezer,365.0,StillTasty
+Raspberry,Fresh/Raw,Room Temperature,1.0,Driscoll's
+Raspberry,Fresh/Raw,Refrigerator,2.0,Driscoll's
+Raspberry,Fresh/Raw,Freezer,365.0,StillTasty
+Blackberry,Fresh/Raw,Room Temperature,1.0,StillTasty
+Blackberry,Fresh/Raw,Refrigerator,3.0,StillTasty
+Blackberry,Fresh/Raw,Freezer,365.0,StillTasty
+Peach,Fresh/Raw,Room Temperature,5.0,StillTasty
+Peach,Ripe but still good,Room Temperature,2.0,StillTasty
+Peach,Fresh/Raw,Refrigerator,10.0,StillTasty
+Peach,Ripe but still good,Refrigerator,5.0,StillTasty
+Peach,Fresh/Raw,Freezer,365.0,StillTasty
+Pear,Fresh/Raw,Room Temperature,7.0,StillTasty
+Pear,Ripe but still good,Room Temperature,3.0,StillTasty
+Pear,Fresh/Raw,Refrigerator,14.0,StillTasty
+Pear,Ripe but still good,Refrigerator,7.0,StillTasty
+Pear,Fresh/Raw,Freezer,365.0,StillTasty
+Plum,Fresh/Raw,Room Temperature,5.0,StillTasty
+Plum,Ripe but still good,Room Temperature,2.0,StillTasty
+Plum,Fresh/Raw,Refrigerator,10.0,StillTasty
+Plum,Ripe but still good,Refrigerator,5.0,StillTasty
+Plum,Fresh/Raw,Freezer,365.0,StillTasty
+Grapes,Fresh/Raw,Room Temperature,3.0,StillTasty
+Grapes,Fresh/Raw,Refrigerator,14.0,StillTasty
+Grapes,Fresh/Raw,Freezer,365.0,StillTasty
+Watermelon,Fresh/Raw,Room Temperature,7.0,TasteOfHome
+Watermelon,Ripe but still good,Room Temperature,5.0,TasteOfHome
+Watermelon,Fresh/Raw,Refrigerator,14.0,Fridge.com
+Watermelon,Ripe but still good,Refrigerator,10.0,Fridge.com
+Watermelon,Fresh/Raw,Freezer,365.0,StillTasty
+Cantaloupe,Fresh/Raw,Room Temperature,5.0,Fridge.com
+Cantaloupe,Ripe but still good,Room Temperature,3.0,Fridge.com
+Cantaloupe,Fresh/Raw,Refrigerator,7.0,Fridge.com
+Cantaloupe,Ripe but still good,Refrigerator,5.0,Fridge.com
+Cantaloupe,Fresh/Raw,Freezer,365.0,StillTasty
+Honeydew,Fresh/Raw,Room Temperature,5.0,Fridge.com
+Honeydew,Ripe but still good,Room Temperature,3.0,Fridge.com
+Honeydew,Fresh/Raw,Refrigerator,7.0,Fridge.com
+Honeydew,Ripe but still good,Refrigerator,5.0,Fridge.com
+Honeydew,Fresh/Raw,Freezer,365.0,StillTasty
+Avocado,Fresh/Raw,Room Temperature,7.0,StillTasty
+Avocado,Ripe but still good,Room Temperature,2.0,WUR Research
+Avocado,Fresh/Raw,Refrigerator,14.0,StillTasty
+Avocado,Ripe but still good,Refrigerator,5.0,WUR Research
+Avocado,Fresh/Raw,Freezer,180.0,StillTasty
+Mango,Fresh/Raw,Room Temperature,5.0,StillTasty
+Mango,Ripe but still good,Room Temperature,2.0,StillTasty
+Mango,Fresh/Raw,Refrigerator,7.0,StillTasty
+Mango,Ripe but still good,Refrigerator,3.0,StillTasty
+Mango,Fresh/Raw,Freezer,365.0,StillTasty
+Pineapple,Fresh/Raw,Room Temperature,3.0,StillTasty
+Pineapple,Ripe but still good,Room Temperature,1.0,StillTasty
+Pineapple,Fresh/Raw,Refrigerator,7.0,StillTasty
+Pineapple,Ripe but still good,Refrigerator,3.0,StillTasty
+Pineapple,Fresh/Raw,Freezer,365.0,StillTasty
+Jackfruit,Fresh/Raw,Room Temperature,3.0,IJAFP Research
+Jackfruit,Ripe but still good,Room Temperature,1.0,IJAFP Research
+Jackfruit,Fresh/Raw,Refrigerator,14.0,IJAFP Research
+Jackfruit,Ripe but still good,Refrigerator,7.0,IJAFP Research
+Jackfruit,Fresh/Raw,Freezer,180.0,StillTasty
+Kiwi,Fresh/Raw,Room Temperature,7.0,StillTasty
+Kiwi,Ripe but still good,Room Temperature,3.0,StillTasty
+Kiwi,Fresh/Raw,Refrigerator,14.0,StillTasty
+Kiwi,Ripe but still good,Refrigerator,7.0,StillTasty
+Kiwi,Fresh/Raw,Freezer,365.0,StillTasty
+Pomegranate,Fresh/Raw,Room Temperature,14.0,StillTasty
+Pomegranate,Ripe but still good,Room Temperature,7.0,StillTasty
+Pomegranate,Fresh/Raw,Refrigerator,60.0,StillTasty
+Pomegranate,Ripe but still good,Refrigerator,30.0,StillTasty
+Pomegranate,Fresh/Raw,Freezer,365.0,StillTasty
+Spinach,Fresh/Raw,Room Temperature,0.5,StillTasty
+Spinach,Fresh/Raw,Refrigerator,7.0,StillTasty
+Spinach,Fresh/Raw,Freezer,365.0,StillTasty
+Lettuce,Fresh/Raw,Room Temperature,1.0,Wildfoods4Wildlife
+Lettuce,Fresh/Raw,Refrigerator,7.0,Wildfoods4Wildlife
+Lettuce,Fresh/Raw,Freezer,180.0,StillTasty
+Kale,Fresh/Raw,Room Temperature,1.0,Wildfoods4Wildlife
+Kale,Fresh/Raw,Refrigerator,7.0,Wildfoods4Wildlife
+Kale,Fresh/Raw,Freezer,365.0,StillTasty
+Arugula,Fresh/Raw,Room Temperature,0.5,Wildfoods4Wildlife
+Arugula,Fresh/Raw,Refrigerator,5.0,Wildfoods4Wildlife
+Arugula,Fresh/Raw,Freezer,180.0,StillTasty
+Collard Greens,Fresh/Raw,Room Temperature,1.0,StillTasty
+Collard Greens,Fresh/Raw,Refrigerator,10.0,StillTasty
+Collard Greens,Fresh/Raw,Freezer,365.0,StillTasty
+Swiss Chard,Fresh/Raw,Room Temperature,1.0,StillTasty
+Swiss Chard,Fresh/Raw,Refrigerator,7.0,StillTasty
+Swiss Chard,Fresh/Raw,Freezer,365.0,StillTasty
+Carrot,Fresh/Raw,Room Temperature,5.0,StillTasty
+Carrot,Fresh/Raw,Refrigerator,30.0,RHS Gardening
+Carrot,Fresh/Raw,Freezer,365.0,StillTasty
+Potato,Fresh/Raw,Room Temperature,120.0,SDSU Extension
+Potato,Fresh/Raw,Refrigerator,60.0,UMaine Extension
+Potato,Fresh/Raw,Freezer,365.0,StillTasty
+Sweet Potato,Fresh/Raw,Room Temperature,30.0,StillTasty
+Sweet Potato,Fresh/Raw,Refrigerator,21.0,StillTasty
+Sweet Potato,Fresh/Raw,Freezer,365.0,StillTasty
+Onion,Fresh/Raw,Room Temperature,240.0,UMaine Extension
+Onion,Fresh/Raw,Refrigerator,60.0,UMaine Extension
+Onion,Fresh/Raw,Freezer,365.0,StillTasty
+Garlic,Fresh/Raw,Room Temperature,90.0,StillTasty
+Garlic,Fresh/Raw,Refrigerator,30.0,StillTasty
+Garlic,Fresh/Raw,Freezer,365.0,StillTasty
+Beet,Fresh/Raw,Room Temperature,7.0,RHS Gardening
+Beet,Fresh/Raw,Refrigerator,21.0,RHS Gardening
+Beet,Fresh/Raw,Freezer,365.0,StillTasty
+Radish,Fresh/Raw,Room Temperature,3.0,StillTasty
+Radish,Fresh/Raw,Refrigerator,14.0,StillTasty
+Radish,Fresh/Raw,Freezer,365.0,StillTasty
+Turnip,Fresh/Raw,Room Temperature,7.0,RHS Gardening
+Turnip,Fresh/Raw,Refrigerator,21.0,RHS Gardening
+Turnip,Fresh/Raw,Freezer,365.0,StillTasty
+Parsnip,Fresh/Raw,Room Temperature,5.0,RHS Gardening
+Parsnip,Fresh/Raw,Refrigerator,21.0,RHS Gardening
+Parsnip,Fresh/Raw,Freezer,365.0,StillTasty
+Broccoli,Fresh/Raw,Room Temperature,2.0,UMaine Extension
+Broccoli,Fresh/Raw,Refrigerator,14.0,UMaine Extension
+Broccoli,Fresh/Raw,Freezer,365.0,StillTasty
+Cauliflower,Fresh/Raw,Room Temperature,3.0,StillTasty
+Cauliflower,Fresh/Raw,Refrigerator,14.0,StillTasty
+Cauliflower,Fresh/Raw,Freezer,365.0,StillTasty
+Cabbage,Fresh/Raw,Room Temperature,7.0,FoodLum
+Cabbage,Fresh/Raw,Refrigerator,30.0,FoodLum
+Cabbage,Fresh/Raw,Freezer,180.0,StillTasty
+Brussels Sprouts,Fresh/Raw,Room Temperature,2.0,StillTasty
+Brussels Sprouts,Fresh/Raw,Refrigerator,14.0,StillTasty
+Brussels Sprouts,Fresh/Raw,Freezer,365.0,StillTasty
+Tomato,Fresh/Raw,Room Temperature,7.0,StillTasty
+Tomato,Ripe but still good,Room Temperature,3.0,StillTasty
+Tomato,Slightly Overripe,Room Temperature,1.0,StillTasty
+Tomato,Fresh/Raw,Refrigerator,14.0,StillTasty
+Tomato,Ripe but still good,Refrigerator,10.0,StillTasty
+Tomato,Slightly Overripe,Refrigerator,5.0,StillTasty
+Tomato,Fresh/Raw,Freezer,180.0,StillTasty
+Bell Pepper,Fresh/Raw,Room Temperature,5.0,DoesItGoBad
+Bell Pepper,Fresh/Raw,Refrigerator,14.0,DoesItGoBad
+Bell Pepper,Fresh/Raw,Freezer,180.0,StillTasty
+Eggplant,Fresh/Raw,Room Temperature,5.0,StillTasty
+Eggplant,Fresh/Raw,Refrigerator,14.0,WFLO Manual
+Eggplant,Fresh/Raw,Freezer,365.0,StillTasty
+Zucchini,Fresh/Raw,Room Temperature,5.0,SimplyRecipes
+Zucchini,Fresh/Raw,Refrigerator,7.0,SimplyRecipes
+Zucchini,Fresh/Raw,Freezer,365.0,StillTasty
+Yellow Squash,Fresh/Raw,Room Temperature,5.0,SimplyRecipes
+Yellow Squash,Fresh/Raw,Refrigerator,7.0,SimplyRecipes
+Yellow Squash,Fresh/Raw,Freezer,365.0,StillTasty
+Cucumber,Fresh/Raw,Room Temperature,3.0,StillTasty
+Cucumber,Fresh/Raw,Refrigerator,7.0,StillTasty
+Cucumber,Fresh/Raw,Freezer,180.0,StillTasty
+Butternut Squash,Fresh/Raw,Room Temperature,60.0,StillTasty
+Butternut Squash,Fresh/Raw,Refrigerator,30.0,StillTasty
+Butternut Squash,Fresh/Raw,Freezer,365.0,StillTasty
+Acorn Squash,Fresh/Raw,Room Temperature,30.0,StillTasty
+Acorn Squash,Fresh/Raw,Refrigerator,21.0,StillTasty
+Acorn Squash,Fresh/Raw,Freezer,365.0,StillTasty
+Green Beans,Fresh/Raw,Room Temperature,2.0,StillTasty
+Green Beans,Fresh/Raw,Refrigerator,7.0,StillTasty
+Green Beans,Fresh/Raw,Freezer,365.0,StillTasty
+Lima Beans,Fresh/Raw,Room Temperature,2.0,StillTasty
+Lima Beans,Fresh/Raw,Refrigerator,5.0,StillTasty
+Lima Beans,Fresh/Raw,Freezer,365.0,StillTasty
+Snap Peas,Fresh/Raw,Room Temperature,2.0,StillTasty
+Snap Peas,Fresh/Raw,Refrigerator,7.0,StillTasty
+Snap Peas,Fresh/Raw,Freezer,365.0,StillTasty
+Snow Peas,Fresh/Raw,Room Temperature,2.0,StillTasty
+Snow Peas,Fresh/Raw,Refrigerator,5.0,StillTasty
+Snow Peas,Fresh/Raw,Freezer,365.0,StillTasty
+Asparagus,Fresh/Raw,Room Temperature,1.0,StillTasty
+Asparagus,Fresh/Raw,Refrigerator,5.0,StillTasty
+Asparagus,Fresh/Raw,Freezer,365.0,StillTasty
+Artichoke,Fresh/Raw,Room Temperature,2.0,StillTasty
+Artichoke,Fresh/Raw,Refrigerator,7.0,StillTasty
+Artichoke,Fresh/Raw,Freezer,365.0,StillTasty
+Sweet Corn,Fresh/Raw,Room Temperature,1.0,Storables
+Sweet Corn,Fresh/Raw,Refrigerator,4.0,Storables
+Sweet Corn,Fresh/Raw,Freezer,365.0,StillTasty
+Mushrooms,Fresh/Raw,Room Temperature,2.0,TasteOfHome
+Mushrooms,Fresh/Raw,Refrigerator,7.0,TasteOfHome
+Mushrooms,Fresh/Raw,Freezer,365.0,StillTasty
+Okra,Fresh/Raw,Room Temperature,3.0,Slurrp
+Okra,Fresh/Raw,Refrigerator,7.0,Slurrp
+Okra,Fresh/Raw,Freezer,365.0,StillTasty
+Bitter Gourd,Fresh/Raw,Room Temperature,3.0,Bitter Melon Guide
+Bitter Gourd,Fresh/Raw,Refrigerator,7.0,Bitter Melon Guide
+Bitter Gourd,Fresh/Raw,Freezer,180.0,StillTasty
+Bottle Gourd,Fresh/Raw,Room Temperature,5.0,StillTasty
+Bottle Gourd,Fresh/Raw,Refrigerator,10.0,StillTasty
+Bottle Gourd,Fresh/Raw,Freezer,365.0,StillTasty
+Ridge Gourd,Fresh/Raw,Room Temperature,4.0,StillTasty
+Ridge Gourd,Fresh/Raw,Refrigerator,7.0,StillTasty
+Ridge Gourd,Fresh/Raw,Freezer,365.0,StillTasty
+Drumstick,Fresh/Raw,Room Temperature,3.0,StillTasty
+Drumstick,Fresh/Raw,Refrigerator,7.0,StillTasty
+Drumstick,Fresh/Raw,Freezer,365.0,StillTasty
+Basil,Fresh/Raw,Room Temperature,14.0,Mashed
+Basil,Fresh/Raw,Refrigerator,7.0,Mashed
+Basil,Fresh/Raw,Freezer,180.0,StillTasty
+Parsley,Fresh/Raw,Room Temperature,3.0,Mashed
+Parsley,Fresh/Raw,Refrigerator,14.0,Mashed
+Parsley,Fresh/Raw,Freezer,180.0,StillTasty
+Cilantro,Fresh/Raw,Room Temperature,3.0,Mashed
+Cilantro,Fresh/Raw,Refrigerator,14.0,Mashed
+Cilantro,Fresh/Raw,Freezer,180.0,StillTasty
+Mint,Fresh/Raw,Room Temperature,3.0,StillTasty
+Mint,Fresh/Raw,Refrigerator,10.0,StillTasty
+Mint,Fresh/Raw,Freezer,180.0,StillTasty
+Thyme,Fresh/Raw,Room Temperature,7.0,Mashed
+Thyme,Fresh/Raw,Refrigerator,14.0,Mashed
+Thyme,Fresh/Raw,Freezer,180.0,StillTasty
+Rosemary,Fresh/Raw,Room Temperature,14.0,Mashed
+Rosemary,Fresh/Raw,Refrigerator,21.0,Mashed
+Rosemary,Fresh/Raw,Freezer,180.0,StillTasty
+Oregano,Fresh/Raw,Room Temperature,7.0,StillTasty
+Oregano,Fresh/Raw,Refrigerator,14.0,StillTasty
+Oregano,Fresh/Raw,Freezer,180.0,StillTasty
+Sage,Fresh/Raw,Room Temperature,7.0,StillTasty
+Sage,Fresh/Raw,Refrigerator,14.0,StillTasty
+Sage,Fresh/Raw,Freezer,180.0,StillTasty
+Dill,Fresh/Raw,Room Temperature,3.0,StillTasty
+Dill,Fresh/Raw,Refrigerator,10.0,StillTasty
+Dill,Fresh/Raw,Freezer,180.0,StillTasty
+Chives,Fresh/Raw,Room Temperature,3.0,StillTasty
+Chives,Fresh/Raw,Refrigerator,14.0,StillTasty
+Chives,Fresh/Raw,Freezer,180.0,StillTasty
+Cranberry,Fresh/Raw,Room Temperature,3.0,StillTasty
+Cranberry,Fresh/Raw,Refrigerator,21.0,StillTasty
+Cranberry,Fresh/Raw,Freezer,365.0,StillTasty
+Gooseberry,Fresh/Raw,Room Temperature,2.0,StillTasty
+Gooseberry,Fresh/Raw,Refrigerator,7.0,StillTasty
+Gooseberry,Fresh/Raw,Freezer,365.0,StillTasty
+Papaya,Fresh/Raw,Room Temperature,5.0,StillTasty
+Papaya,Ripe but still good,Room Temperature,2.0,StillTasty
+Papaya,Fresh/Raw,Refrigerator,7.0,StillTasty
+Papaya,Ripe but still good,Refrigerator,3.0,StillTasty
+Papaya,Fresh/Raw,Freezer,365.0,StillTasty
+Dragon Fruit,Fresh/Raw,Room Temperature,5.0,StillTasty
+Dragon Fruit,Ripe but still good,Room Temperature,2.0,StillTasty
+Dragon Fruit,Fresh/Raw,Refrigerator,10.0,StillTasty
+Dragon Fruit,Ripe but still good,Refrigerator,5.0,StillTasty
+Dragon Fruit,Fresh/Raw,Freezer,365.0,StillTasty
+Star Fruit,Fresh/Raw,Room Temperature,3.0,StillTasty
+Star Fruit,Ripe but still good,Room Temperature,1.0,StillTasty
+Star Fruit,Fresh/Raw,Refrigerator,7.0,StillTasty
+Star Fruit,Ripe but still good,Refrigerator,3.0,StillTasty
+Star Fruit,Fresh/Raw,Freezer,180.0,StillTasty
+Guava,Fresh/Raw,Room Temperature,5.0,StillTasty
+Guava,Ripe but still good,Room Temperature,2.0,StillTasty
+Guava,Fresh/Raw,Refrigerator,7.0,StillTasty
+Guava,Ripe but still good,Refrigerator,3.0,StillTasty
+Guava,Fresh/Raw,Freezer,365.0,StillTasty
+Celery,Fresh/Raw,Room Temperature,3.0,StillTasty
+Celery,Fresh/Raw,Refrigerator,14.0,StillTasty
+Celery,Fresh/Raw,Freezer,365.0,StillTasty
+Leek,Fresh/Raw,Room Temperature,3.0,StillTasty
+Leek,Fresh/Raw,Refrigerator,14.0,StillTasty
+Leek,Fresh/Raw,Freezer,365.0,StillTasty
+Fennel,Fresh/Raw,Room Temperature,3.0,StillTasty
+Fennel,Fresh/Raw,Refrigerator,10.0,StillTasty
+Fennel,Fresh/Raw,Freezer,365.0,StillTasty
+Bok Choy,Fresh/Raw,Room Temperature,1.0,StillTasty
+Bok Choy,Fresh/Raw,Refrigerator,7.0,StillTasty
+Bok Choy,Fresh/Raw,Freezer,365.0,StillTasty
+Cabbage Chinese,Fresh/Raw,Room Temperature,2.0,StillTasty
+Cabbage Chinese,Fresh/Raw,Refrigerator,10.0,StillTasty
+Cabbage Chinese,Fresh/Raw,Freezer,365.0,StillTasty
+Water Chestnut,Fresh/Raw,Room Temperature,7.0,StillTasty
+Water Chestnut,Fresh/Raw,Refrigerator,21.0,StillTasty
+Water Chestnut,Fresh/Raw,Freezer,365.0,StillTasty
+Pumpkin,Fresh/Raw,Room Temperature,60.0,StillTasty
+Pumpkin,Fresh/Raw,Refrigerator,30.0,StillTasty
+Pumpkin,Fresh/Raw,Freezer,365.0,StillTasty
+Spaghetti Squash,Fresh/Raw,Room Temperature,30.0,StillTasty
+Spaghetti Squash,Fresh/Raw,Refrigerator,21.0,StillTasty
+Spaghetti Squash,Fresh/Raw,Freezer,365.0,StillTasty
+Fenugreek Leaves,Fresh/Raw,Room Temperature,1.0,Slurrp
+Fenugreek Leaves,Fresh/Raw,Refrigerator,5.0,Slurrp
+Fenugreek Leaves,Fresh/Raw,Freezer,180.0,StillTasty
+Mustard Greens,Fresh/Raw,Room Temperature,1.0,StillTasty
+Mustard Greens,Fresh/Raw,Refrigerator,7.0,StillTasty
+Mustard Greens,Fresh/Raw,Freezer,365.0,StillTasty
+Curry Leaves,Fresh/Raw,Room Temperature,2.0,StillTasty
+Curry Leaves,Fresh/Raw,Refrigerator,7.0,StillTasty
+Curry Leaves,Fresh/Raw,Freezer,180.0,StillTasty
+Ginger,Fresh/Raw,Room Temperature,21.0,StillTasty
+Ginger,Fresh/Raw,Refrigerator,30.0,StillTasty
+Ginger,Fresh/Raw,Freezer,180.0,StillTasty
+Turmeric Root,Fresh/Raw,Room Temperature,14.0,StillTasty
+Turmeric Root,Fresh/Raw,Refrigerator,21.0,StillTasty
+Turmeric Root,Fresh/Raw,Freezer,180.0,StillTasty
+Red Cabbage,Fresh/Raw,Room Temperature,7.0,StillTasty
+Red Cabbage,Fresh/Raw,Refrigerator,30.0,StillTasty
+Red Cabbage,Fresh/Raw,Freezer,180.0,StillTasty
+Napa Cabbage,Fresh/Raw,Room Temperature,3.0,StillTasty
+Napa Cabbage,Fresh/Raw,Refrigerator,14.0,StillTasty
+Napa Cabbage,Fresh/Raw,Freezer,365.0,StillTasty
+Jalapeño,Fresh/Raw,Room Temperature,5.0,StillTasty
+Jalapeño,Fresh/Raw,Refrigerator,14.0,StillTasty
+Jalapeño,Fresh/Raw,Freezer,180.0,StillTasty
+Serrano Pepper,Fresh/Raw,Room Temperature,5.0,StillTasty
+Serrano Pepper,Fresh/Raw,Refrigerator,14.0,StillTasty
+Serrano Pepper,Fresh/Raw,Freezer,180.0,StillTasty
+Habanero,Fresh/Raw,Room Temperature,7.0,StillTasty
+Habanero,Fresh/Raw,Refrigerator,21.0,StillTasty
+Habanero,Fresh/Raw,Freezer,180.0,StillTasty
+Jicama,Fresh/Raw,Room Temperature,14.0,StillTasty
+Jicama,Fresh/Raw,Refrigerator,30.0,StillTasty
+Jicama,Fresh/Raw,Freezer,365.0,StillTasty
+Rutabaga,Fresh/Raw,Room Temperature,14.0,StillTasty
+Rutabaga,Fresh/Raw,Refrigerator,30.0,StillTasty
+Rutabaga,Fresh/Raw,Freezer,365.0,StillTasty
+Kohlrabi,Fresh/Raw,Room Temperature,7.0,StillTasty
+Kohlrabi,Fresh/Raw,Refrigerator,21.0,StillTasty
+Kohlrabi,Fresh/Raw,Freezer,365.0,StillTasty
+Apple,Underripe,Room Temperature,30.0,Extension UMaine
+Apple,Underripe,Refrigerator,90.0,Extension UMaine
+Pear,Underripe,Room Temperature,14.0,StillTasty
+Pear,Underripe,Refrigerator,21.0,StillTasty
+Peach,Underripe,Room Temperature,7.0,StillTasty
+Peach,Underripe,Refrigerator,14.0,StillTasty
+Plum,Underripe,Room Temperature,7.0,StillTasty
+Plum,Underripe,Refrigerator,14.0,StillTasty
+Avocado,Underripe,Room Temperature,14.0,WUR Research
+Avocado,Underripe,Refrigerator,21.0,WUR Research
+Mango,Underripe,Room Temperature,10.0,StillTasty
+Mango,Underripe,Refrigerator,14.0,StillTasty
+Kiwi,Underripe,Room Temperature,14.0,StillTasty
+Kiwi,Underripe,Refrigerator,21.0,StillTasty
+Papaya,Underripe,Room Temperature,10.0,StillTasty
+Papaya,Underripe,Refrigerator,14.0,StillTasty
+Apple Granny Smith,Fresh/Raw,Room Temperature,14.0,StillTasty
+Apple Granny Smith,Fresh/Raw,Refrigerator,90.0,StillTasty
+Apple Granny Smith,Fresh/Raw,Freezer,365.0,StillTasty
+Apple Red Delicious,Fresh/Raw,Room Temperature,21.0,StillTasty
+Apple Red Delicious,Fresh/Raw,Refrigerator,60.0,StillTasty
+Apple Red Delicious,Fresh/Raw,Freezer,365.0,StillTasty
+Apple Gala,Fresh/Raw,Room Temperature,14.0,StillTasty
+Apple Gala,Fresh/Raw,Refrigerator,45.0,StillTasty
+Apple Gala,Fresh/Raw,Freezer,365.0,StillTasty
+Apple Fuji,Fresh/Raw,Room Temperature,28.0,StillTasty
+Apple Fuji,Fresh/Raw,Refrigerator,120.0,StillTasty
+Apple Fuji,Fresh/Raw,Freezer,365.0,StillTasty
+Orange Navel,Fresh/Raw,Room Temperature,7.0,CitrusAmerica
+Orange Navel,Fresh/Raw,Refrigerator,28.0,CitrusAmerica
+Orange Navel,Fresh/Raw,Freezer,180.0,StillTasty
+Orange Valencia,Fresh/Raw,Room Temperature,5.0,CitrusAmerica
+Orange Valencia,Fresh/Raw,Refrigerator,21.0,CitrusAmerica
+Orange Valencia,Fresh/Raw,Freezer,180.0,StillTasty
+Orange Blood,Fresh/Raw,Room Temperature,7.0,CitrusAmerica
+Orange Blood,Fresh/Raw,Refrigerator,21.0,CitrusAmerica
+Orange Blood,Fresh/Raw,Freezer,180.0,StillTasty
+Potato Russet,Fresh/Raw,Room Temperature,150.0,SDSU Extension
+Potato Russet,Fresh/Raw,Refrigerator,90.0,SDSU Extension
+Potato Russet,Fresh/Raw,Freezer,365.0,StillTasty
+Potato Red,Fresh/Raw,Room Temperature,90.0,SDSU Extension
+Potato Red,Fresh/Raw,Refrigerator,60.0,SDSU Extension
+Potato Red,Fresh/Raw,Freezer,365.0,StillTasty
+Potato Yukon,Fresh/Raw,Room Temperature,120.0,SDSU Extension
+Potato Yukon,Fresh/Raw,Refrigerator,75.0,SDSU Extension
+Potato Yukon,Fresh/Raw,Freezer,365.0,StillTasty
+Potato Fingerling,Fresh/Raw,Room Temperature,60.0,SDSU Extension
+Potato Fingerling,Fresh/Raw,Refrigerator,45.0,SDSU Extension
+Potato Fingerling,Fresh/Raw,Freezer,365.0,StillTasty
+Tarragon,Fresh/Raw,Room Temperature,5.0,StillTasty
+Tarragon,Fresh/Raw,Refrigerator,10.0,StillTasty
+Tarragon,Fresh/Raw,Freezer,180.0,StillTasty
+Marjoram,Fresh/Raw,Room Temperature,7.0,StillTasty
+Marjoram,Fresh/Raw,Refrigerator,14.0,StillTasty
+Marjoram,Fresh/Raw,Freezer,180.0,StillTasty
+Bay Leaves,Fresh/Raw,Room Temperature,14.0,StillTasty
+Bay Leaves,Fresh/Raw,Refrigerator,21.0,StillTasty
+Bay Leaves,Fresh/Raw,Freezer,180.0,StillTasty
+Lemongrass,Fresh/Raw,Room Temperature,7.0,StillTasty
+Lemongrass,Fresh/Raw,Refrigerator,21.0,StillTasty
+Lemongrass,Fresh/Raw,Freezer,180.0,StillTasty
+Thai Basil,Fresh/Raw,Room Temperature,10.0,StillTasty
+Thai Basil,Fresh/Raw,Refrigerator,7.0,StillTasty
+Thai Basil,Fresh/Raw,Freezer,180.0,StillTasty
+Lychee,Fresh/Raw,Room Temperature,3.0,StillTasty
+Lychee,Fresh/Raw,Refrigerator,7.0,StillTasty
+Lychee,Fresh/Raw,Freezer,365.0,StillTasty
+Rambutan,Fresh/Raw,Room Temperature,3.0,StillTasty
+Rambutan,Fresh/Raw,Refrigerator,5.0,StillTasty
+Rambutan,Fresh/Raw,Freezer,365.0,StillTasty
+Longan,Fresh/Raw,Room Temperature,5.0,StillTasty
+Longan,Fresh/Raw,Refrigerator,7.0,StillTasty
+Longan,Fresh/Raw,Freezer,365.0,StillTasty
+Durian,Fresh/Raw,Room Temperature,2.0,Thailand Storage
+Durian,Fresh/Raw,Refrigerator,5.0,Thailand Storage
+Durian,Fresh/Raw,Freezer,180.0,StillTasty
+Passion Fruit,Fresh/Raw,Room Temperature,7.0,StillTasty
+Passion Fruit,Ripe but still good,Room Temperature,3.0,StillTasty
+Passion Fruit,Fresh/Raw,Refrigerator,14.0,StillTasty
+Passion Fruit,Ripe but still good,Refrigerator,7.0,StillTasty
+Passion Fruit,Fresh/Raw,Freezer,365.0,StillTasty
+Custard Apple,Fresh/Raw,Room Temperature,3.0,StillTasty
+Custard Apple,Ripe but still good,Room Temperature,1.0,StillTasty
+Custard Apple,Fresh/Raw,Refrigerator,5.0,StillTasty
+Custard Apple,Ripe but still good,Refrigerator,2.0,StillTasty
+Custard Apple,Fresh/Raw,Freezer,180.0,StillTasty
+Coconut,Fresh/Raw,Room Temperature,30.0,StillTasty
+Coconut,Fresh/Raw,Refrigerator,60.0,StillTasty
+Coconut,Fresh/Raw,Freezer,180.0,StillTasty
+Tindora,Fresh/Raw,Room Temperature,3.0,NDTV Food
+Tindora,Fresh/Raw,Refrigerator,7.0,NDTV Food
+Tindora,Fresh/Raw,Freezer,180.0,StillTasty
+Cluster Beans,Fresh/Raw,Room Temperature,3.0,NDTV Food
+Cluster Beans,Fresh/Raw,Refrigerator,7.0,NDTV Food
+Cluster Beans,Fresh/Raw,Freezer,180.0,StillTasty
+Snake Gourd,Fresh/Raw,Room Temperature,3.0,NDTV Food
+Snake Gourd,Fresh/Raw,Refrigerator,7.0,NDTV Food
+Snake Gourd,Fresh/Raw,Freezer,180.0,StillTasty
+Ash Gourd,Fresh/Raw,Room Temperature,7.0,NDTV Food
+Ash Gourd,Fresh/Raw,Refrigerator,14.0,NDTV Food
+Ash Gourd,Fresh/Raw,Freezer,180.0,StillTasty
+Pointed Gourd,Fresh/Raw,Room Temperature,3.0,NDTV Food
+Pointed Gourd,Fresh/Raw,Refrigerator,7.0,NDTV Food
+Pointed Gourd,Fresh/Raw,Freezer,180.0,StillTasty
+Elephant Foot Yam,Fresh/Raw,Room Temperature,14.0,NDTV Food
+Elephant Foot Yam,Fresh/Raw,Refrigerator,30.0,NDTV Food
+Elephant Foot Yam,Fresh/Raw,Freezer,180.0,StillTasty
+Colocasia,Fresh/Raw,Room Temperature,7.0,NDTV Food
+Colocasia,Fresh/Raw,Refrigerator,14.0,NDTV Food
+Colocasia,Fresh/Raw,Freezer,180.0,StillTasty
+Amaranth Leaves,Fresh/Raw,Room Temperature,1.0,NDTV Food
+Amaranth Leaves,Fresh/Raw,Refrigerator,5.0,NDTV Food
+Amaranth Leaves,Fresh/Raw,Freezer,180.0,StillTasty
+Lotus Root,Fresh/Raw,Room Temperature,3.0,NDTV Food
+Lotus Root,Fresh/Raw,Refrigerator,7.0,NDTV Food
+Lotus Root,Fresh/Raw,Freezer,180.0,StillTasty
+Banana Flower,Fresh/Raw,Room Temperature,2.0,NDTV Food
+Banana Flower,Fresh/Raw,Refrigerator,5.0,NDTV Food
+Banana Flower,Fresh/Raw,Freezer,180.0,StillTasty
+Plantain,Fresh/Raw,Room Temperature,7.0,NDTV Food
+Plantain,Ripe but still good,Room Temperature,3.0,NDTV Food
+Plantain,Fresh/Raw,Refrigerator,14.0,NDTV Food
+Plantain,Ripe but still good,Refrigerator,7.0,NDTV Food
+Plantain,Fresh/Raw,Freezer,180.0,StillTasty
+Sapota,Fresh/Raw,Room Temperature,5.0,NDTV Food
+Sapota,Ripe but still good,Room Temperature,2.0,NDTV Food
+Sapota,Fresh/Raw,Refrigerator,10.0,NDTV Food
+Sapota,Ripe but still good,Refrigerator,5.0,NDTV Food
+Sapota,Fresh/Raw,Freezer,180.0,StillTasty
+Jamun,Fresh/Raw,Room Temperature,2.0,NDTV Food
+Jamun,Fresh/Raw,Refrigerator,5.0,NDTV Food
+Jamun,Fresh/Raw,Freezer,180.0,StillTasty
+Sitaphal,Fresh/Raw,Room Temperature,3.0,NDTV Food
+Sitaphal,Ripe but still good,Room Temperature,1.0,NDTV Food
+Sitaphal,Fresh/Raw,Refrigerator,5.0,NDTV Food
+Sitaphal,Ripe but still good,Refrigerator,2.0,NDTV Food
+Sitaphal,Fresh/Raw,Freezer,180.0,StillTasty
+Chikoo,Fresh/Raw,Room Temperature,5.0,NDTV Food
+Chikoo,Ripe but still good,Room Temperature,2.0,NDTV Food
+Chikoo,Fresh/Raw,Refrigerator,10.0,NDTV Food
+Chikoo,Ripe but still good,Refrigerator,5.0,NDTV Food
+Chikoo,Fresh/Raw,Freezer,180.0,StillTasty
+Amla,Fresh/Raw,Room Temperature,7.0,NDTV Food
+Amla,Fresh/Raw,Refrigerator,14.0,NDTV Food
+Amla,Fresh/Raw,Freezer,180.0,StillTasty
+Bael Fruit,Fresh/Raw,Room Temperature,7.0,NDTV Food
+Bael Fruit,Fresh/Raw,Refrigerator,14.0,NDTV Food
+Bael Fruit,Fresh/Raw,Freezer,180.0,StillTasty
+Bell Pepper Green,Fresh/Raw,Room Temperature,5.0,DoesItGoBad
+Bell Pepper Green,Fresh/Raw,Refrigerator,14.0,DoesItGoBad
+Bell Pepper Green,Fresh/Raw,Freezer,180.0,StillTasty
+Bell Pepper Red,Fresh/Raw,Room Temperature,4.0,DoesItGoBad
+Bell Pepper Red,Fresh/Raw,Refrigerator,10.0,DoesItGoBad
+Bell Pepper Red,Fresh/Raw,Freezer,180.0,StillTasty
+Bell Pepper Yellow,Fresh/Raw,Room Temperature,4.0,DoesItGoBad
+Bell Pepper Yellow,Fresh/Raw,Refrigerator,10.0,DoesItGoBad
+Bell Pepper Yellow,Fresh/Raw,Freezer,180.0,StillTasty
+Bell Pepper Orange,Fresh/Raw,Room Temperature,4.0,DoesItGoBad
+Bell Pepper Orange,Fresh/Raw,Refrigerator,10.0,DoesItGoBad
+Bell Pepper Orange,Fresh/Raw,Freezer,180.0,StillTasty
+Tomato Cherry,Fresh/Raw,Room Temperature,7.0,StillTasty
+Tomato Cherry,Ripe but still good,Room Temperature,3.0,StillTasty
+Tomato Cherry,Fresh/Raw,Refrigerator,14.0,StillTasty
+Tomato Cherry,Ripe but still good,Refrigerator,7.0,StillTasty
+Tomato Cherry,Fresh/Raw,Freezer,180.0,StillTasty
+Tomato Roma,Fresh/Raw,Room Temperature,7.0,StillTasty
+Tomato Roma,Ripe but still good,Room Temperature,3.0,StillTasty
+Tomato Roma,Fresh/Raw,Refrigerator,14.0,StillTasty
+Tomato Roma,Ripe but still good,Refrigerator,7.0,StillTasty
+Tomato Roma,Fresh/Raw,Freezer,180.0,StillTasty
+Tomato Beefsteak,Fresh/Raw,Room Temperature,7.0,StillTasty
+Tomato Beefsteak,Ripe but still good,Room Temperature,3.0,StillTasty
+Tomato Beefsteak,Fresh/Raw,Refrigerator,14.0,StillTasty
+Tomato Beefsteak,Ripe but still good,Refrigerator,7.0,StillTasty
+Tomato Beefsteak,Fresh/Raw,Freezer,180.0,StillTasty
+Tomato Grape,Fresh/Raw,Room Temperature,7.0,StillTasty
+Tomato Grape,Ripe but still good,Room Temperature,3.0,StillTasty
+Tomato Grape,Fresh/Raw,Refrigerator,14.0,StillTasty
+Tomato Grape,Ripe but still good,Refrigerator,7.0,StillTasty
+Tomato Grape,Fresh/Raw,Freezer,180.0,StillTasty
+Lettuce Iceberg,Fresh/Raw,Room Temperature,1.0,Wildfoods4Wildlife
+Lettuce Iceberg,Fresh/Raw,Refrigerator,7.0,Wildfoods4Wildlife
+Lettuce Iceberg,Fresh/Raw,Freezer,180.0,StillTasty
+Lettuce Romaine,Fresh/Raw,Room Temperature,1.0,Wildfoods4Wildlife
+Lettuce Romaine,Fresh/Raw,Refrigerator,10.0,Wildfoods4Wildlife
+Lettuce Romaine,Fresh/Raw,Freezer,180.0,StillTasty
+Lettuce Butterhead,Fresh/Raw,Room Temperature,1.0,Wildfoods4Wildlife
+Lettuce Butterhead,Fresh/Raw,Refrigerator,5.0,Wildfoods4Wildlife
+Lettuce Butterhead,Fresh/Raw,Freezer,180.0,StillTasty
+Lettuce Leaf,Fresh/Raw,Room Temperature,1.0,Wildfoods4Wildlife
+Lettuce Leaf,Fresh/Raw,Refrigerator,7.0,Wildfoods4Wildlife
+Lettuce Leaf,Fresh/Raw,Freezer,180.0,StillTasty
+Shiitake Mushrooms,Fresh/Raw,Room Temperature,2.0,Consensus Research
+Shiitake Mushrooms,Fresh/Raw,Refrigerator,7.0,Consensus Research
+Shiitake Mushrooms,Fresh/Raw,Freezer,365.0,StillTasty
+Portobello Mushrooms,Fresh/Raw,Room Temperature,2.0,Consensus Research
+Portobello Mushrooms,Fresh/Raw,Refrigerator,5.0,Consensus Research
+Portobello Mushrooms,Fresh/Raw,Freezer,365.0,StillTasty
+Oyster Mushrooms,Fresh/Raw,Room Temperature,1.0,Consensus Research
+Oyster Mushrooms,Fresh/Raw,Refrigerator,5.0,Consensus Research
+Oyster Mushrooms,Fresh/Raw,Freezer,365.0,StillTasty
+Cremini Mushrooms,Fresh/Raw,Room Temperature,2.0,Consensus Research
+Cremini Mushrooms,Fresh/Raw,Refrigerator,7.0,Consensus Research
+Cremini Mushrooms,Fresh/Raw,Freezer,365.0,StillTasty
+Enoki Mushrooms,Fresh/Raw,Room Temperature,1.0,Consensus Research
+Enoki Mushrooms,Fresh/Raw,Refrigerator,7.0,Consensus Research
+Enoki Mushrooms,Fresh/Raw,Freezer,365.0,StillTasty
+Black Beans,Fresh/Raw,Room Temperature,2.0,StillTasty
+Black Beans,Fresh/Raw,Refrigerator,5.0,StillTasty
+Black Beans,Fresh/Raw,Freezer,365.0,StillTasty
+Fava Beans,Fresh/Raw,Room Temperature,2.0,StillTasty
+Fava Beans,Fresh/Raw,Refrigerator,5.0,StillTasty
+Fava Beans,Fresh/Raw,Freezer,365.0,StillTasty
+Edamame,Fresh/Raw,Room Temperature,1.0,StillTasty
+Edamame,Fresh/Raw,Refrigerator,3.0,StillTasty
+Edamame,Fresh/Raw,Freezer,365.0,StillTasty
+Yard Long Beans,Fresh/Raw,Room Temperature,2.0,StillTasty
+Yard Long Beans,Fresh/Raw,Refrigerator,7.0,StillTasty
+Yard Long Beans,Fresh/Raw,Freezer,365.0,StillTasty
+Romano Beans,Fresh/Raw,Room Temperature,2.0,StillTasty
+Romano Beans,Fresh/Raw,Refrigerator,7.0,StillTasty
+Romano Beans,Fresh/Raw,Freezer,365.0,StillTasty
+Green Onion,Fresh/Raw,Room Temperature,3.0,UMaine Extension
+Green Onion,Fresh/Raw,Refrigerator,7.0,UMaine Extension
+Green Onion,Fresh/Raw,Freezer,180.0,StillTasty
+Red Onion,Fresh/Raw,Room Temperature,180.0,UMaine Extension
+Red Onion,Fresh/Raw,Refrigerator,45.0,UMaine Extension
+Red Onion,Fresh/Raw,Freezer,365.0,StillTasty
+Sweet Onion,Fresh/Raw,Room Temperature,90.0,UMaine Extension
+Sweet Onion,Fresh/Raw,Refrigerator,30.0,UMaine Extension
+Sweet Onion,Fresh/Raw,Freezer,365.0,StillTasty
+Shallot,Fresh/Raw,Room Temperature,30.0,StillTasty
+Shallot,Fresh/Raw,Refrigerator,14.0,StillTasty
+Shallot,Fresh/Raw,Freezer,365.0,StillTasty
+Pearl Onion,Fresh/Raw,Room Temperature,60.0,StillTasty
+Pearl Onion,Fresh/Raw,Refrigerator,21.0,StillTasty
+Pearl Onion,Fresh/Raw,Freezer,365.0,StillTasty
+Kabocha Squash,Fresh/Raw,Room Temperature,60.0,StillTasty
+Kabocha Squash,Fresh/Raw,Refrigerator,30.0,StillTasty
+Kabocha Squash,Fresh/Raw,Freezer,365.0,StillTasty
+Delicata Squash,Fresh/Raw,Room Temperature,30.0,StillTasty
+Delicata Squash,Fresh/Raw,Refrigerator,21.0,StillTasty
+Delicata Squash,Fresh/Raw,Freezer,365.0,StillTasty
+Hubbard Squash,Fresh/Raw,Room Temperature,90.0,StillTasty
+Hubbard Squash,Fresh/Raw,Refrigerator,60.0,StillTasty
+Hubbard Squash,Fresh/Raw,Freezer,365.0,StillTasty
+Patty Pan Squash,Fresh/Raw,Room Temperature,5.0,StillTasty
+Patty Pan Squash,Fresh/Raw,Refrigerator,7.0,StillTasty
+Patty Pan Squash,Fresh/Raw,Freezer,365.0,StillTasty
+Crookneck Squash,Fresh/Raw,Room Temperature,5.0,StillTasty
+Crookneck Squash,Fresh/Raw,Refrigerator,7.0,StillTasty
+Crookneck Squash,Fresh/Raw,Freezer,365.0,StillTasty
+Elderberry,Fresh/Raw,Room Temperature,2.0,StillTasty
+Elderberry,Fresh/Raw,Refrigerator,5.0,StillTasty
+Elderberry,Fresh/Raw,Freezer,365.0,StillTasty
+Huckleberry,Fresh/Raw,Room Temperature,2.0,StillTasty
+Huckleberry,Fresh/Raw,Refrigerator,7.0,StillTasty
+Huckleberry,Fresh/Raw,Freezer,365.0,StillTasty
+Mulberry,Fresh/Raw,Room Temperature,1.0,StillTasty
+Mulberry,Fresh/Raw,Refrigerator,3.0,StillTasty
+Mulberry,Fresh/Raw,Freezer,365.0,StillTasty
+Boysenberry,Fresh/Raw,Room Temperature,1.0,StillTasty
+Boysenberry,Fresh/Raw,Refrigerator,3.0,StillTasty
+Boysenberry,Fresh/Raw,Freezer,365.0,StillTasty
+Loganberry,Fresh/Raw,Room Temperature,1.0,StillTasty
+Loganberry,Fresh/Raw,Refrigerator,3.0,StillTasty
+Loganberry,Fresh/Raw,Freezer,365.0,StillTasty
+Tangerine,Fresh/Raw,Room Temperature,7.0,CitrusAmerica
+Tangerine,Fresh/Raw,Refrigerator,14.0,CitrusAmerica
+Tangerine,Fresh/Raw,Freezer,180.0,StillTasty
+Clementine,Fresh/Raw,Room Temperature,7.0,CitrusAmerica
+Clementine,Fresh/Raw,Refrigerator,14.0,CitrusAmerica
+Clementine,Fresh/Raw,Freezer,180.0,StillTasty
+Mandarin,Fresh/Raw,Room Temperature,7.0,CitrusAmerica
+Mandarin,Fresh/Raw,Refrigerator,14.0,CitrusAmerica
+Mandarin,Fresh/Raw,Freezer,180.0,StillTasty
+Meyer Lemon,Fresh/Raw,Room Temperature,14.0,CitrusAmerica
+Meyer Lemon,Fresh/Raw,Refrigerator,28.0,CitrusAmerica
+Meyer Lemon,Fresh/Raw,Freezer,365.0,StillTasty
+Key Lime,Fresh/Raw,Room Temperature,7.0,CitrusAmerica
+Key Lime,Fresh/Raw,Refrigerator,14.0,CitrusAmerica
+Key Lime,Fresh/Raw,Freezer,365.0,StillTasty
+Watercress,Fresh/Raw,Room Temperature,0.5,Wildfoods4Wildlife
+Watercress,Fresh/Raw,Refrigerator,5.0,Wildfoods4Wildlife
+Watercress,Fresh/Raw,Freezer,180.0,StillTasty
+Dandelion Greens,Fresh/Raw,Room Temperature,1.0,Wildfoods4Wildlife
+Dandelion Greens,Fresh/Raw,Refrigerator,7.0,Wildfoods4Wildlife
+Dandelion Greens,Fresh/Raw,Freezer,365.0,StillTasty
+Purslane,Fresh/Raw,Room Temperature,1.0,Wildfoods4Wildlife
+Purslane,Fresh/Raw,Refrigerator,5.0,Wildfoods4Wildlife
+Purslane,Fresh/Raw,Freezer,180.0,StillTasty
+Lamb's Quarters,Fresh/Raw,Room Temperature,1.0,Wildfoods4Wildlife
+Lamb's Quarters,Fresh/Raw,Refrigerator,5.0,Wildfoods4Wildlife
+Lamb's Quarters,Fresh/Raw,Freezer,180.0,StillTasty
+Mache,Fresh/Raw,Room Temperature,1.0,Wildfoods4Wildlife
+Mache,Fresh/Raw,Refrigerator,5.0,Wildfoods4Wildlife
+Mache,Fresh/Raw,Freezer,180.0,StillTasty
+Peach,Slightly Overripe,Room Temperature,1.0,StillTasty
+Peach,Slightly Overripe,Refrigerator,3.0,StillTasty
+Peach,Slightly Overripe,Freezer,90.0,StillTasty
+Pear,Slightly Overripe,Room Temperature,1.0,StillTasty
+Pear,Slightly Overripe,Refrigerator,3.0,StillTasty
+Pear,Slightly Overripe,Freezer,90.0,StillTasty
+Plum,Slightly Overripe,Room Temperature,1.0,StillTasty
+Plum,Slightly Overripe,Refrigerator,3.0,StillTasty
+Plum,Slightly Overripe,Freezer,90.0,StillTasty
+Avocado,Slightly Overripe,Room Temperature,1.0,StillTasty
+Avocado,Slightly Overripe,Refrigerator,3.0,StillTasty
+Avocado,Slightly Overripe,Freezer,90.0,StillTasty
+Mango,Slightly Overripe,Room Temperature,1.0,StillTasty
+Mango,Slightly Overripe,Refrigerator,3.0,StillTasty
+Mango,Slightly Overripe,Freezer,90.0,StillTasty
+Pineapple,Slightly Overripe,Room Temperature,1.0,StillTasty
+Pineapple,Slightly Overripe,Refrigerator,3.0,StillTasty
+Pineapple,Slightly Overripe,Freezer,90.0,StillTasty
+Kiwi,Slightly Overripe,Room Temperature,1.0,StillTasty
+Kiwi,Slightly Overripe,Refrigerator,3.0,StillTasty
+Kiwi,Slightly Overripe,Freezer,90.0,StillTasty
+Papaya,Slightly Overripe,Room Temperature,1.0,StillTasty
+Papaya,Slightly Overripe,Refrigerator,3.0,StillTasty
+Papaya,Slightly Overripe,Freezer,90.0,StillTasty
+Guava,Slightly Overripe,Room Temperature,1.0,StillTasty
+Guava,Slightly Overripe,Refrigerator,3.0,StillTasty
+Guava,Slightly Overripe,Freezer,90.0,StillTasty
+Grapes,Slightly Overripe,Room Temperature,1.0,StillTasty
+Grapes,Slightly Overripe,Refrigerator,3.0,StillTasty
+Grapes,Slightly Overripe,Freezer,90.0,StillTasty
+Watermelon,Slightly Overripe,Room Temperature,1.0,StillTasty
+Watermelon,Slightly Overripe,Refrigerator,3.0,StillTasty
+Watermelon,Slightly Overripe,Freezer,90.0,StillTasty
+Cantaloupe,Slightly Overripe,Room Temperature,1.0,StillTasty
+Cantaloupe,Slightly Overripe,Refrigerator,3.0,StillTasty
+Cantaloupe,Slightly Overripe,Freezer,90.0,StillTasty
+Honeydew,Slightly Overripe,Room Temperature,1.0,StillTasty
+Honeydew,Slightly Overripe,Refrigerator,3.0,StillTasty
+Honeydew,Slightly Overripe,Freezer,90.0,StillTasty
+Orange,Underripe,Room Temperature,10.0,StillTasty
+Orange,Underripe,Refrigerator,14.0,StillTasty
+Orange,Underripe,Freezer,365.0,StillTasty
+Lemon,Underripe,Room Temperature,10.0,StillTasty
+Lemon,Underripe,Refrigerator,14.0,StillTasty
+Lemon,Underripe,Freezer,365.0,StillTasty
+Lime,Underripe,Room Temperature,10.0,StillTasty
+Lime,Underripe,Refrigerator,14.0,StillTasty
+Lime,Underripe,Freezer,365.0,StillTasty
+Grapefruit,Underripe,Room Temperature,10.0,StillTasty
+Grapefruit,Underripe,Refrigerator,14.0,StillTasty
+Grapefruit,Underripe,Freezer,365.0,StillTasty
+Strawberry,Underripe,Room Temperature,10.0,StillTasty
+Strawberry,Underripe,Refrigerator,14.0,StillTasty
+Strawberry,Underripe,Freezer,365.0,StillTasty
+Blueberry,Underripe,Room Temperature,10.0,StillTasty
+Blueberry,Underripe,Refrigerator,14.0,StillTasty
+Blueberry,Underripe,Freezer,365.0,StillTasty
+Raspberry,Underripe,Room Temperature,10.0,StillTasty
+Raspberry,Underripe,Refrigerator,14.0,StillTasty
+Raspberry,Underripe,Freezer,365.0,StillTasty
+Blackberry,Underripe,Room Temperature,10.0,StillTasty
+Blackberry,Underripe,Refrigerator,14.0,StillTasty
+Blackberry,Underripe,Freezer,365.0,StillTasty
+Watermelon,Underripe,Room Temperature,10.0,StillTasty
+Watermelon,Underripe,Refrigerator,14.0,StillTasty
+Watermelon,Underripe,Freezer,365.0,StillTasty
+Cantaloupe,Underripe,Room Temperature,10.0,StillTasty
+Cantaloupe,Underripe,Refrigerator,14.0,StillTasty
+Cantaloupe,Underripe,Freezer,365.0,StillTasty
+Honeydew,Underripe,Room Temperature,10.0,StillTasty
+Honeydew,Underripe,Refrigerator,14.0,StillTasty
+Honeydew,Underripe,Freezer,365.0,StillTasty
+Jackfruit,Underripe,Room Temperature,7.0,StillTasty
+Jackfruit,Underripe,Refrigerator,10.0,StillTasty
+Jackfruit,Slightly Overripe,Room Temperature,1.0,StillTasty
+Jackfruit,Slightly Overripe,Refrigerator,2.0,StillTasty
+Dragon Fruit,Underripe,Room Temperature,7.0,StillTasty
+Dragon Fruit,Underripe,Refrigerator,10.0,StillTasty
+Dragon Fruit,Slightly Overripe,Room Temperature,1.0,StillTasty
+Dragon Fruit,Slightly Overripe,Refrigerator,2.0,StillTasty
+Star Fruit,Underripe,Room Temperature,7.0,StillTasty
+Star Fruit,Underripe,Refrigerator,10.0,StillTasty
+Star Fruit,Slightly Overripe,Room Temperature,1.0,StillTasty
+Star Fruit,Slightly Overripe,Refrigerator,2.0,StillTasty
+Lychee,Underripe,Room Temperature,7.0,StillTasty
+Lychee,Underripe,Refrigerator,10.0,StillTasty
+Lychee,Slightly Overripe,Room Temperature,1.0,StillTasty
+Lychee,Slightly Overripe,Refrigerator,2.0,StillTasty
+Rambutan,Underripe,Room Temperature,7.0,StillTasty
+Rambutan,Underripe,Refrigerator,10.0,StillTasty
+Rambutan,Slightly Overripe,Room Temperature,1.0,StillTasty
+Rambutan,Slightly Overripe,Refrigerator,2.0,StillTasty
+Longan,Underripe,Room Temperature,7.0,StillTasty
+Longan,Underripe,Refrigerator,10.0,StillTasty
+Longan,Slightly Overripe,Room Temperature,1.0,StillTasty
+Longan,Slightly Overripe,Refrigerator,2.0,StillTasty
+Durian,Underripe,Room Temperature,7.0,StillTasty
+Durian,Underripe,Refrigerator,10.0,StillTasty
+Durian,Slightly Overripe,Room Temperature,1.0,StillTasty
+Durian,Slightly Overripe,Refrigerator,2.0,StillTasty
+Passion Fruit,Underripe,Room Temperature,7.0,StillTasty
+Passion Fruit,Underripe,Refrigerator,10.0,StillTasty
+Passion Fruit,Slightly Overripe,Room Temperature,1.0,StillTasty
+Passion Fruit,Slightly Overripe,Refrigerator,2.0,StillTasty
+Custard Apple,Underripe,Room Temperature,7.0,StillTasty
+Custard Apple,Underripe,Refrigerator,10.0,StillTasty
+Custard Apple,Slightly Overripe,Room Temperature,1.0,StillTasty
+Custard Apple,Slightly Overripe,Refrigerator,2.0,StillTasty
+Sapota,Underripe,Room Temperature,7.0,NDTV Food
+Sapota,Underripe,Refrigerator,10.0,NDTV Food
+Sapota,Slightly Overripe,Room Temperature,1.0,NDTV Food
+Sapota,Slightly Overripe,Refrigerator,2.0,NDTV Food
+Jamun,Underripe,Room Temperature,7.0,NDTV Food
+Jamun,Underripe,Refrigerator,10.0,NDTV Food
+Jamun,Slightly Overripe,Room Temperature,1.0,NDTV Food
+Jamun,Slightly Overripe,Refrigerator,2.0,NDTV Food
+Sitaphal,Underripe,Room Temperature,7.0,NDTV Food
+Sitaphal,Underripe,Refrigerator,10.0,NDTV Food
+Sitaphal,Slightly Overripe,Room Temperature,1.0,NDTV Food
+Sitaphal,Slightly Overripe,Refrigerator,2.0,NDTV Food
+Chikoo,Underripe,Room Temperature,7.0,NDTV Food
+Chikoo,Underripe,Refrigerator,10.0,NDTV Food
+Chikoo,Slightly Overripe,Room Temperature,1.0,NDTV Food
+Chikoo,Slightly Overripe,Refrigerator,2.0,NDTV Food
+Amla,Underripe,Room Temperature,7.0,NDTV Food
+Amla,Underripe,Refrigerator,10.0,NDTV Food
+Amla,Slightly Overripe,Room Temperature,1.0,NDTV Food
+Amla,Slightly Overripe,Refrigerator,2.0,NDTV Food
+Bael Fruit,Underripe,Room Temperature,7.0,NDTV Food
+Bael Fruit,Underripe,Refrigerator,10.0,NDTV Food
+Bael Fruit,Slightly Overripe,Room Temperature,1.0,NDTV Food
+Bael Fruit,Slightly Overripe,Refrigerator,2.0,NDTV Food
+Daikon Radish,Fresh/Raw,Room Temperature,7.0,StillTasty
+Daikon Radish,Fresh/Raw,Refrigerator,21.0,StillTasty
+Daikon Radish,Fresh/Raw,Freezer,365.0,StillTasty
+Black Radish,Fresh/Raw,Room Temperature,5.0,StillTasty
+Black Radish,Fresh/Raw,Refrigerator,14.0,StillTasty
+Black Radish,Fresh/Raw,Freezer,365.0,StillTasty
+Horseradish,Fresh/Raw,Room Temperature,14.0,StillTasty
+Horseradish,Fresh/Raw,Refrigerator,30.0,StillTasty
+Horseradish,Fresh/Raw,Freezer,180.0,StillTasty
+Purple Potato,Fresh/Raw,Room Temperature,90.0,SDSU Extension
+Purple Potato,Fresh/Raw,Refrigerator,45.0,SDSU Extension
+Purple Potato,Fresh/Raw,Freezer,365.0,StillTasty
+New Potato,Fresh/Raw,Room Temperature,30.0,SDSU Extension
+New Potato,Fresh/Raw,Refrigerator,21.0,SDSU Extension
+New Potato,Fresh/Raw,Freezer,365.0,StillTasty
+Endive,Fresh/Raw,Room Temperature,1.0,Wildfoods4Wildlife
+Endive,Fresh/Raw,Refrigerator,7.0,Wildfoods4Wildlife
+Endive,Fresh/Raw,Freezer,180.0,StillTasty
+Escarole,Fresh/Raw,Room Temperature,1.0,Wildfoods4Wildlife
+Escarole,Fresh/Raw,Refrigerator,7.0,Wildfoods4Wildlife
+Escarole,Fresh/Raw,Freezer,180.0,StillTasty
+Radicchio,Fresh/Raw,Room Temperature,2.0,Wildfoods4Wildlife
+Radicchio,Fresh/Raw,Refrigerator,10.0,Wildfoods4Wildlife
+Radicchio,Fresh/Raw,Freezer,180.0,StillTasty
+Frisee,Fresh/Raw,Room Temperature,1.0,Wildfoods4Wildlife
+Frisee,Fresh/Raw,Refrigerator,5.0,Wildfoods4Wildlife
+Frisee,Fresh/Raw,Freezer,180.0,StillTasty
+Mizuna,Fresh/Raw,Room Temperature,1.0,Wildfoods4Wildlife
+Mizuna,Fresh/Raw,Refrigerator,7.0,Wildfoods4Wildlife
+Mizuna,Fresh/Raw,Freezer,180.0,StillTasty
+Napa Cabbage Chinese,Fresh/Raw,Room Temperature,3.0,StillTasty
+Napa Cabbage Chinese,Fresh/Raw,Refrigerator,14.0,StillTasty
+Napa Cabbage Chinese,Fresh/Raw,Freezer,365.0,StillTasty
+Daikon,Fresh/Raw,Room Temperature,7.0,StillTasty
+Daikon,Fresh/Raw,Refrigerator,21.0,StillTasty
+Daikon,Fresh/Raw,Freezer,365.0,StillTasty
+Yu Choy,Fresh/Raw,Room Temperature,1.0,StillTasty
+Yu Choy,Fresh/Raw,Refrigerator,5.0,StillTasty
+Yu Choy,Fresh/Raw,Freezer,180.0,StillTasty
+Gai Lan,Fresh/Raw,Room Temperature,1.0,StillTasty
+Gai Lan,Fresh/Raw,Refrigerator,7.0,StillTasty
+Gai Lan,Fresh/Raw,Freezer,180.0,StillTasty
+Tatsoi,Fresh/Raw,Room Temperature,1.0,StillTasty
+Tatsoi,Fresh/Raw,Refrigerator,7.0,StillTasty
+Tatsoi,Fresh/Raw,Freezer,180.0,StillTasty
+Galangal,Fresh/Raw,Room Temperature,14.0,StillTasty
+Galangal,Fresh/Raw,Refrigerator,21.0,StillTasty
+Galangal,Fresh/Raw,Freezer,180.0,StillTasty
+Cardamom Pods,Fresh/Raw,Room Temperature,30.0,StillTasty
+Cardamom Pods,Fresh/Raw,Refrigerator,60.0,StillTasty
+Cardamom Pods,Fresh/Raw,Freezer,365.0,StillTasty
+Star Anise,Fresh/Raw,Room Temperature,365.0,StillTasty
+Star Anise,Fresh/Raw,Refrigerator,365.0,StillTasty
+Star Anise,Fresh/Raw,Freezer,730.0,StillTasty
+Cinnamon Stick,Fresh/Raw,Room Temperature,365.0,StillTasty
+Cinnamon Stick,Fresh/Raw,Refrigerator,365.0,StillTasty
+Cinnamon Stick,Fresh/Raw,Freezer,730.0,StillTasty
+Cloves,Fresh/Raw,Room Temperature,365.0,StillTasty
+Cloves,Fresh/Raw,Refrigerator,365.0,StillTasty
+Cloves,Fresh/Raw,Freezer,730.0,StillTasty
+Fresh Pea Pods,Fresh/Raw,Room Temperature,2.0,StillTasty
+Fresh Pea Pods,Fresh/Raw,Refrigerator,5.0,StillTasty
+Fresh Pea Pods,Fresh/Raw,Freezer,365.0,StillTasty
+Black Eyed Peas Fresh,Fresh/Raw,Room Temperature,2.0,StillTasty
+Black Eyed Peas Fresh,Fresh/Raw,Refrigerator,7.0,StillTasty
+Black Eyed Peas Fresh,Fresh/Raw,Freezer,365.0,StillTasty
+Chickpeas Fresh,Fresh/Raw,Room Temperature,3.0,StillTasty
+Chickpeas Fresh,Fresh/Raw,Refrigerator,7.0,StillTasty
+Chickpeas Fresh,Fresh/Raw,Freezer,365.0,StillTasty
+Lentils Fresh,Fresh/Raw,Room Temperature,3.0,StillTasty
+Lentils Fresh,Fresh/Raw,Refrigerator,7.0,StillTasty
+Lentils Fresh,Fresh/Raw,Freezer,365.0,StillTasty
+Kidney Beans Fresh,Fresh/Raw,Room Temperature,2.0,StillTasty
+Kidney Beans Fresh,Fresh/Raw,Refrigerator,5.0,StillTasty
+Kidney Beans Fresh,Fresh/Raw,Freezer,365.0,StillTasty
+Baby Spinach,Fresh/Raw,Room Temperature,0.5,Wildfoods4Wildlife
+Baby Spinach,Fresh/Raw,Refrigerator,5.0,Wildfoods4Wildlife
+Baby Spinach,Fresh/Raw,Freezer,365.0,StillTasty
+Baby Carrots,Fresh/Raw,Room Temperature,3.0,StillTasty
+Baby Carrots,Fresh/Raw,Refrigerator,21.0,StillTasty
+Baby Carrots,Fresh/Raw,Freezer,365.0,StillTasty
+Baby Corn,Fresh/Raw,Room Temperature,1.0,StillTasty
+Baby Corn,Fresh/Raw,Refrigerator,5.0,StillTasty
+Baby Corn,Fresh/Raw,Freezer,365.0,StillTasty
+Mini Peppers,Fresh/Raw,Room Temperature,5.0,DoesItGoBad
+Mini Peppers,Fresh/Raw,Refrigerator,10.0,DoesItGoBad
+Mini Peppers,Fresh/Raw,Freezer,180.0,StillTasty
+Baby Eggplant,Fresh/Raw,Room Temperature,3.0,WFLO Manual
+Baby Eggplant,Fresh/Raw,Refrigerator,7.0,WFLO Manual
+Baby Eggplant,Fresh/Raw,Freezer,180.0,StillTasty
+Persimmon,Fresh/Raw,Room Temperature,5.0,StillTasty
+Persimmon,Ripe but still good,Room Temperature,2.0,StillTasty
+Persimmon,Fresh/Raw,Refrigerator,10.0,StillTasty
+Persimmon,Ripe but still good,Refrigerator,5.0,StillTasty
+Persimmon,Fresh/Raw,Freezer,365.0,StillTasty
+Fig,Fresh/Raw,Room Temperature,2.0,StillTasty
+Fig,Ripe but still good,Room Temperature,1.0,StillTasty
+Fig,Fresh/Raw,Refrigerator,5.0,StillTasty
+Fig,Ripe but still good,Refrigerator,2.0,StillTasty
+Fig,Fresh/Raw,Freezer,365.0,StillTasty
+Date,Fresh/Raw,Room Temperature,30.0,StillTasty
+Date,Fresh/Raw,Refrigerator,180.0,StillTasty
+Date,Fresh/Raw,Freezer,365.0,StillTasty
+Quince,Fresh/Raw,Room Temperature,7.0,StillTasty
+Quince,Fresh/Raw,Refrigerator,21.0,StillTasty
+Quince,Fresh/Raw,Freezer,365.0,StillTasty
+Kumquat,Fresh/Raw,Room Temperature,7.0,CitrusAmerica
+Kumquat,Fresh/Raw,Refrigerator,14.0,CitrusAmerica
+Kumquat,Fresh/Raw,Freezer,180.0,StillTasty
+Romanesco,Fresh/Raw,Room Temperature,2.0,StillTasty
+Romanesco,Fresh/Raw,Refrigerator,7.0,StillTasty
+Romanesco,Fresh/Raw,Freezer,365.0,StillTasty
+Celeriac,Fresh/Raw,Room Temperature,7.0,RHS Gardening
+Celeriac,Fresh/Raw,Refrigerator,21.0,RHS Gardening
+Celeriac,Fresh/Raw,Freezer,365.0,StillTasty
+Salsify,Fresh/Raw,Room Temperature,5.0,RHS Gardening
+Salsify,Fresh/Raw,Refrigerator,14.0,RHS Gardening
+Salsify,Fresh/Raw,Freezer,365.0,StillTasty
+Jerusalem Artichoke,Fresh/Raw,Room Temperature,7.0,StillTasty
+Jerusalem Artichoke,Fresh/Raw,Refrigerator,14.0,StillTasty
+Jerusalem Artichoke,Fresh/Raw,Freezer,365.0,StillTasty
+Cardoon,Fresh/Raw,Room Temperature,3.0,StillTasty
+Cardoon,Fresh/Raw,Refrigerator,7.0,StillTasty
+Cardoon,Fresh/Raw,Freezer,365.0,StillTasty
+Garlic Elephant,Fresh/Raw,Room Temperature,120.0,StillTasty
+Garlic Elephant,Fresh/Raw,Refrigerator,60.0,StillTasty
+Garlic Elephant,Fresh/Raw,Freezer,365.0,StillTasty
+Garlic Black,Fresh/Raw,Room Temperature,60.0,StillTasty
+Garlic Black,Fresh/Raw,Refrigerator,30.0,StillTasty
+Garlic Black,Fresh/Raw,Freezer,365.0,StillTasty
+Corn White,Fresh/Raw,Room Temperature,1.0,Storables
+Corn White,Fresh/Raw,Refrigerator,4.0,Storables
+Corn White,Fresh/Raw,Freezer,365.0,StillTasty
+Corn Yellow,Fresh/Raw,Room Temperature,1.0,Storables
+Corn Yellow,Fresh/Raw,Refrigerator,4.0,Storables
+Corn Yellow,Fresh/Raw,Freezer,365.0,StillTasty
+Corn Bi-Color,Fresh/Raw,Room Temperature,1.0,Storables
+Corn Bi-Color,Fresh/Raw,Refrigerator,4.0,Storables
+Corn Bi-Color,Fresh/Raw,Freezer,365.0,StillTasty
+Avocado Hass,Underripe,Room Temperature,14.0,WUR Research
+Avocado Hass,Fresh/Raw,Room Temperature,7.0,WUR Research
+Avocado Hass,Ripe but still good,Room Temperature,2.0,WUR Research
+Avocado Hass,Slightly Overripe,Room Temperature,1.0,WUR Research
+Avocado Hass,Underripe,Refrigerator,21.0,WUR Research
+Avocado Hass,Fresh/Raw,Refrigerator,14.0,WUR Research
+Avocado Hass,Ripe but still good,Refrigerator,5.0,WUR Research
+Avocado Hass,Slightly Overripe,Refrigerator,2.0,WUR Research
+Avocado Hass,Fresh/Raw,Freezer,180.0,StillTasty
+Banana Plantain,Underripe,Room Temperature,14.0,StillTasty
+Banana Plantain,Fresh/Raw,Room Temperature,7.0,StillTasty
+Banana Plantain,Ripe but still good,Room Temperature,3.0,StillTasty
+Banana Plantain,Slightly Overripe,Room Temperature,1.0,StillTasty
+Banana Plantain,Underripe,Refrigerator,21.0,StillTasty
+Banana Plantain,Fresh/Raw,Refrigerator,14.0,StillTasty
+Banana Plantain,Ripe but still good,Refrigerator,7.0,StillTasty
+Banana Plantain,Slightly Overripe,Refrigerator,3.0,StillTasty
+Banana Plantain,Fresh/Raw,Freezer,90.0,StillTasty
+Ivy Gourd,Fresh/Raw,Room Temperature,3.0,NDTV Food
+Ivy Gourd,Fresh/Raw,Refrigerator,7.0,NDTV Food
+Ivy Gourd,Fresh/Raw,Freezer,180.0,StillTasty
+Ridge Gourd,Fresh/Raw,Room Temperature,3.0,NDTV Food
+Ridge Gourd,Fresh/Raw,Refrigerator,7.0,NDTV Food
+Ridge Gourd,Fresh/Raw,Freezer,180.0,StillTasty
+Snake Gourd,Fresh/Raw,Room Temperature,3.0,NDTV Food
+Snake Gourd,Fresh/Raw,Refrigerator,7.0,NDTV Food
+Snake Gourd,Fresh/Raw,Freezer,180.0,StillTasty
+Bottle Gourd,Fresh/Raw,Room Temperature,5.0,NDTV Food
+Bottle Gourd,Fresh/Raw,Refrigerator,10.0,NDTV Food
+Bottle Gourd,Fresh/Raw,Freezer,180.0,StillTasty
+Ash Gourd,Fresh/Raw,Room Temperature,7.0,NDTV Food
+Ash Gourd,Fresh/Raw,Refrigerator,14.0,NDTV Food
+Ash Gourd,Fresh/Raw,Freezer,180.0,StillTasty
+Carrot Baby,Fresh/Raw,Room Temperature,3.0,StillTasty
+Carrot Baby,Fresh/Raw,Refrigerator,21.0,StillTasty
+Carrot Baby,Fresh/Raw,Freezer,365.0,StillTasty
+Carrot Purple,Fresh/Raw,Room Temperature,5.0,StillTasty
+Carrot Purple,Fresh/Raw,Refrigerator,30.0,StillTasty
+Carrot Purple,Fresh/Raw,Freezer,365.0,StillTasty
+Carrot Yellow,Fresh/Raw,Room Temperature,5.0,StillTasty
+Carrot Yellow,Fresh/Raw,Refrigerator,30.0,StillTasty
+Carrot Yellow,Fresh/Raw,Freezer,365.0,StillTasty
+Carrot White,Fresh/Raw,Room Temperature,5.0,StillTasty
+Carrot White,Fresh/Raw,Refrigerator,30.0,StillTasty
+Carrot White,Fresh/Raw,Freezer,365.0,StillTasty
+Beet Golden,Fresh/Raw,Room Temperature,7.0,RHS Gardening
+Beet Golden,Fresh/Raw,Refrigerator,21.0,RHS Gardening
+Beet Golden,Fresh/Raw,Freezer,365.0,StillTasty
+Beet Chioggia,Fresh/Raw,Room Temperature,7.0,RHS Gardening
+Beet Chioggia,Fresh/Raw,Refrigerator,21.0,RHS Gardening
+Beet Chioggia,Fresh/Raw,Freezer,365.0,StillTasty
+Beet White,Fresh/Raw,Room Temperature,7.0,RHS Gardening
+Beet White,Fresh/Raw,Refrigerator,21.0,RHS Gardening
+Beet White,Fresh/Raw,Freezer,365.0,StillTasty
+Cherimoya,Fresh/Raw,Room Temperature,3.0,StillTasty
+Cherimoya,Ripe but still good,Room Temperature,1.0,StillTasty
+Cherimoya,Fresh/Raw,Refrigerator,5.0,StillTasty
+Cherimoya,Ripe but still good,Refrigerator,2.0,StillTasty
+Cherimoya,Fresh/Raw,Freezer,180.0,StillTasty
+Feijoa,Fresh/Raw,Room Temperature,3.0,StillTasty
+Feijoa,Fresh/Raw,Refrigerator,7.0,StillTasty
+Feijoa,Fresh/Raw,Freezer,180.0,StillTasty
+Tamarillo,Fresh/Raw,Room Temperature,5.0,StillTasty
+Tamarillo,Fresh/Raw,Refrigerator,10.0,StillTasty
+Tamarillo,Fresh/Raw,Freezer,180.0,StillTasty
+Mangosteen,Fresh/Raw,Room Temperature,5.0,StillTasty
+Mangosteen,Fresh/Raw,Refrigerator,10.0,StillTasty
+Mangosteen,Fresh/Raw,Freezer,180.0,StillTasty
+Soursop,Fresh/Raw,Room Temperature,3.0,StillTasty
+Soursop,Ripe but still good,Room Temperature,1.0,StillTasty
+Soursop,Fresh/Raw,Refrigerator,5.0,StillTasty
+Soursop,Ripe but still good,Refrigerator,2.0,StillTasty
+Soursop,Fresh/Raw,Freezer,180.0,StillTasty
+Breadfruit,Fresh/Raw,Room Temperature,5.0,StillTasty
+Breadfruit,Fresh/Raw,Refrigerator,10.0,StillTasty
+Buddha's Hand,Fresh/Raw,Room Temperature,14.0,CitrusAmerica
